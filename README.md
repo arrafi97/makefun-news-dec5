@@ -21,7 +21,7 @@ what was deliberately left out because it did not happen on 5 December.
 ## How it is built
 
 `render.py` (Python 3 + Pillow, no network) draws the 1024×1024 image from
-the verified fact base and writes `entry.png` (100,612 bytes, 256-colour
+the verified fact base and writes `entry.png` (100,613 bytes, 256-colour
 palette). `main.ts` (Node 22, standard library only) writes the embedded
 PNG to `/output/entry.png`; it is deterministic — two runs produce
 identical bytes.
@@ -31,7 +31,8 @@ identical bytes.
 All stories and numbers come from the 5 December 2026 UTC day (closed
 07:00 WIB 6 December), cross-checked against at least two sources where
 labelled CONFIRMED. The Bitcoin low ($40,833, 13:09 UTC) and close
-(~$43,168, −5.1%) are the Binance/Finnhub figures; the Gambia voter
+(~$43,079, −5.3%) are the Binance/Finnhub daily-candle figures, refreshed
+in the final pre-submit check; the Gambia voter
 count (1,146,474 registered) is the IEC figure. The Fort Hood execution
 (19:17 UTC) and the Reko Diq siege ending (8 hostages executed, 7 gunmen
 killed, 1,251 evacuated) are the final outcomes of the day — earlier

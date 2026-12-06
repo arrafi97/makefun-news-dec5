@@ -4,7 +4,8 @@
 One 1024x1024 broadsheet ("THE WORLD IN ONE DAY") drawn with PIL only.
 Two layouts: A = "One Day, One Hero" (one giant hero + 12 medium cards),
 B = broadsheet (3 heroes + 10 medium cards). Usage: python3 render.py A|B out.png
-All facts from hidden_files/news05dec-facts/FACTS.md Run 7 (6 Dec 00:30 UTC).
+All facts from hidden_files/news05dec-facts/FACTS.md Run 7 (6 Dec 00:30 UTC),
+BTC close refreshed to the final daily candle (Run 11, 6 Dec 16:00 UTC).
 Deterministic: fixed colours, fixed geometry, no randomness, no timestamps.
 """
 import sys
@@ -559,9 +560,9 @@ CARDS = [
          why="",
          src="5 Dec · Gaza Media Office · WHO"),
     dict(n=8, scene="bitcoin", region="MARKETS · CRYPTO", badge="CONFIRMED",
-         sbadge="−5.1% DAY",
+         sbadge="−5.3% DAY",
          headline="Bitcoin sinks to $40,833, lowest since January 2024",
-         body="The crash deepened; the day closed near $43,168, down 5.1% on the day.",
+         body="The crash deepened; the day closed near $43,079, down 5.3% on the day.",
          why="",
          src="5 Dec · Binance · Finnhub"),
     dict(n=9, scene="doha", region="QATAR · DIPLOMACY", badge="OFFICIAL",

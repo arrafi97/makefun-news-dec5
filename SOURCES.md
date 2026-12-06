@@ -39,8 +39,8 @@ unverified.
    220,000+ people since 7 Nov; 570+ suspected meningitis cases, most in
    babies.
 8. **Bitcoin sinks to $40,833, lowest since January 2024** — Binance /
-   Finnhub. Intraday low $40,833 at 13:09 UTC; the day closed near $43,168,
-   down 5.1%.
+   Finnhub. Intraday low $40,833 at 13:09 UTC; the day closed near $43,079,
+   down 5.3%.
 9. **Doha Forum: Guterres offers a Hormuz way out; MI6 warns on AI** —
    Doha Forum / AP. The UN chief says Iran may reopen the strait if the US
    accepts domestic enrichment; MI6 chief Metreweli warns of AI's
